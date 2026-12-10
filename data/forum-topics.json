@@ -1,0 +1,158 @@
+[
+  {
+    "id": "corrosion-charpente-douala-kribi",
+    "category": "corrosion",
+    "categoryLabel": "Inox & Corrosion",
+    "date": "Décembre 2026",
+    "readTime": "4 min",
+    "author": "Bureau d’Études CONMIX SARL",
+    "severity": "Fréquent en zone côtière",
+    "title": "Charpente métallique qui rouille vite à Douala ou Kribi : comment la protéger durablement ?",
+    "summary": "L’air chaud, humide et salin du littoral camerounais accélère la corrosion de l’acier non préparé. Voici le protocole anticorrosion qui multiplie par 5 la durée de vie de votre hangar.",
+    "problem": "De nombreux hangars et auvents métalliques posés à Douala, Bonabéri, Kribi ou Limbé présentent des cloques de peinture et de la rouille perforante moins de 18 mois après la livraison, surtout au niveau des pieds de poteaux, des soudures et des pannes.",
+    "causes": [
+      "Application directe d’une peinture antirouille basique sur un acier encore couvert de calamine, de graisse ou d’humidité.",
+      "Absence de couche primaire riche en zinc ou épaisseur de film sec trop faible (une seule couche fine).",
+      "Zone de rétention d’eau en pied de poteau (platine noyée dans le sol sans décaissé ni pente d’évacuation).",
+      "Soudures réalisées sur site non brossées et non retouchées après le levage."
+    ],
+    "solution": [
+      "Préparation mécanique rigoureuse en atelier (dégraissage complet + décalaminage / brossage mécanique soigné ou sablage Sa 2.5 pour sites industriels).",
+      "Application d’un primaire anticorrosion époxy ou riche en zinc (épaisseur contrôlée) suivi d’une couche de finition polyuréthane résistante aux UV tropicaux.",
+      "Privilégier des pannes C/Z galvanisées à chaud pour la toiture et le bardage, naturellement protégées contre la condensation.",
+      "Surélever systématiquement les platines de pieds de poteaux sur un dé béton hors d’eau (+15 à +20 cm) et effectuer les retouches peinture après serrage des boulons sur chantier."
+    ],
+    "avoid": "Ne jamais peindre un acier mouillé par la rosée du matin ni laisser des tôles ou profilés en contact direct avec la terre humide avant montage.",
+    "tip": "Un entretien visuel annuel des zones exposées (gouttières, pieds de poteaux, boulonnerie) coûte 10 fois moins cher qu’une réhabilitation lourde de charpente."
+  },
+  {
+    "id": "portail-coulissant-bloque-affaissement",
+    "category": "menuiserie",
+    "categoryLabel": "Menuiserie & Portails",
+    "date": "Décembre 2026",
+    "readTime": "3 min",
+    "author": "Équipe Conmixture — Atelier Bekoko",
+    "severity": "Problème courant",
+    "title": "Portail coulissant qui coince, déraille ou s’affaisse : les 4 causes réelles et les remèdes",
+    "summary": "Un portail lourd qui force à l’ouverture finit toujours par casser son moteur ou tordre son cadre. Découvrez comment diagnostiquer et corriger le défaut dès la conception ou en réparation.",
+    "problem": "Quelques mois après son installation, un portail coulissant résidentiel ou industriel devient difficile à pousser, frotte sur le pilier, sort de son rail ou grille prématurément sa motorisation.",
+    "causes": [
+      "Rail posé sur une simple chape mince au lieu d’une vraie longrine en béton armé (le sol travaille et le rail se déforme au passage des véhicules).",
+      "Galets (roues à gorge) sous-dimensionnés par rapport au poids réel du vantail ou dépourvus de roulements étanches.",
+      "Châssis fabriqué avec des tubes trop fins (< 2 mm) sans triangulation interne, qui finit par « piquer du nez ».",
+      "Guide supérieur mal aligné ou jeu de dilatation insuffisant sous le soleil."
+    ],
+    "solution": [
+      "Couler une longrine en béton armé d’au moins 25 × 30 cm sur toute la course du portail (ouverture + refoulement) avec un rail acier galvanisé parfaitement de niveau.",
+      "Choisir des galets à roulements à billes étanches dimensionnés avec une marge de sécurité de 50 % au-dessus du poids du portail.",
+      "Dimensionner le cadre principal en tube acier forte épaisseur (2 à 3 mm) avec traverse basse renforcée et soudure continue en atelier.",
+      "Vérifier l’aplomb des piliers, installer un guide supérieur réglable à olives nylon et une butée de fin de course amortie."
+    ],
+    "avoid": "Évitez de forcer sur un portail motorisé qui accroche : cela détruit la crémaillère et le réducteur en quelques semaines.",
+    "tip": "Chez Conmixture, chaque portail est livré avec une note de génie civil simple pour le maçon afin que le rail reste parfaitement droit pendant des années."
+  },
+  {
+    "id": "inox-304-vs-316-cameroun",
+    "category": "corrosion",
+    "categoryLabel": "Inox & Corrosion",
+    "date": "Décembre 2026",
+    "readTime": "3 min",
+    "author": "Équipe Conmixture — Menuiserie Inox",
+    "severity": "Choix matériaux",
+    "title": "Inox 304 ou Inox 316 pour vos garde-corps et balcons au Cameroun : comment éviter les taches de rouille ?",
+    "summary": "L’inox « ne rouille pas »… à condition de choisir la bonne nuance et la bonne technique de soudure ! Guide clair pour Douala, Kribi, Limbé et Yaoundé.",
+    "problem": "Des garde-corps, mains courantes ou portails en acier inoxydable récemment installés développent des points bruns (« piqûres de rouille ») surtout autour des soudures et sur les façades exposées à la pluie.",
+    "causes": [
+      "Utilisation d’un faux inox (nuance 201 très bon marché) vendu à la place du véritable Inox 304 ou 316.",
+      "Pose d’Inox 304 en extérieur direct en bord de mer (Kribi, Limbé) ou en environnement industriel agressif où seul l’Inox 316 résiste aux chlorures.",
+      "Contamination ferrique : utilisation de la même meuleuse ou brosse métallique que pour l’acier ordinaire, déposant des particules de fer sur l’inox.",
+      "Soudures TIG non décapées et non passivées après assemblage."
+    ],
+    "solution": [
+      "Intérieur et villes hors littoral (Yaoundé, Bafoussam, intérieur villas à Douala) : utiliser impérativement du véritable Inox 304 (18 % chrome, 8 % nickel).",
+      "Extérieur en zone côtière ou industrielle (Kribi, Limbé, Bonabéri, bords de piscine) : privilégier l’Inox 316 (enrichi en molybdène anticorrosion marine).",
+      "Exiger des outils dédiés exclusivement à l’inox (disques sans fer, brosses inox) et un soudage TIG propre suivi d’un décapage/passivation et polissage miroir ou brossé.",
+      "Nettoyer simplement à l’eau claire savonneuse 2 fois par an pour retirer les dépôts salins."
+    ],
+    "avoid": "Ne jamais nettoyer un garde-corps en inox avec de l’eau de Javel (chlore) ou de l’acide chlorhydrique : cela attaque immédiatement la couche protectrice.",
+    "tip": "Test rapide sur chantier : un aimant puissant colle fortement sur l’acier ordinaire ou les nuances bas de gamme, mais très faiblement (ou pas du tout) sur un vrai Inox 304/316."
+  },
+  {
+    "id": "optimisation-eurocodes-tonnage-hangar",
+    "category": "bim",
+    "categoryLabel": "BIM & Eurocodes",
+    "date": "Décembre 2026",
+    "readTime": "5 min",
+    "author": "Bureau d’Études CONMIX SARL",
+    "severity": "Économie & Sécurité",
+    "title": "Hangar métallique : comment une note de calcul Eurocodes évite les effondrements ET économise 15 à 25 % d’acier",
+    "summary": "Construire « à l’œil » conduit soit à un ouvrage dangereux sous les tornades tropicales, soit à un surpoids inutile qui gonfle votre facture d’acier.",
+    "problem": "Beaucoup de maîtres d’ouvrage reçoivent deux devis très différents pour un même hangar (ex. 30 × 20 m) sans savoir si le moins cher est dangereux ou si le plus cher est surdimensionné.",
+    "causes": [
+      "Dimensionnement empirique sans calcul des charges de vent (arrachement toiture lors des orages au Cameroun).",
+      "Profilés choisis « par habitude » sans tenir compte des jarrets aux encastrements ni des contreventements de stabilité.",
+      "Erreurs d’assemblages (platines trop fines, boulons sous-dimensionnés) qui créent des points de rupture même si les poteaux sont gros.",
+      "Débits approximatifs en atelier entraînant jusqu’à 15 % de chutes d’acier facturées au client."
+    ],
+    "solution": [
+      "Réaliser une modélisation aux éléments finis 3D (Robot Structural Analysis) conforme aux Eurocodes EN 1991 (vent) et EN 1993 (acier) en vérifiant les états limites ELU et ELS.",
+      "Optimiser chaque famille de profilés (portiques à jarrets IPE/HEB, pannes C/Z galvanisées, croix de Saint-André) pour placer la matière uniquement là où les efforts sont maximaux.",
+      "Générer la maquette BIM 3D sous Autodesk Advance Steel pour vérifier zéro collision, éditer les plans de fabrication exacts et sortir un métré au kilogramme près.",
+      "Exiger la note de calcul et le tonnage total d’acier certifié (S235) avant de comparer deux devis concurrents."
+    ],
+    "avoid": "Ne comparez jamais deux devis de charpente uniquement au prix global : comparez toujours le tonnage d’acier (kg/m²), la nuance d’acier et l’existence d’une note de calcul.",
+    "tip": "Sur un hangar de 600 à 1 500 m², une étude BIM 3D sérieuse s’autofinance plusieurs fois grâce aux tonnes d’acier inutilement surdimensionnées qu’elle évite."
+  },
+  {
+    "id": "defauts-soudure-fissures-porosites",
+    "category": "soudure",
+    "categoryLabel": "Soudure & Atelier",
+    "date": "Décembre 2026",
+    "readTime": "4 min",
+    "author": "Atelier de Fabrication — Bekoko",
+    "severity": "Qualité structurelle",
+    "title": "Fissures, soufflures et manque de pénétration en soudure : comment contrôler la qualité sur vos ouvrages ?",
+    "summary": "En construction métallique, la solidité d’une charpente ou d’une passerelle dépend directement de ses soudures. Les points clés vérifiés par nos chefs d’atelier.",
+    "problem": "Des cordons de soudure irréguliers, poreux (petits trous) ou collés en surface peuvent céder sous charge ou fissurer sous les vibrations industrielles.",
+    "causes": [
+      "Électrodes humides non étuvées ou gaz de protection MIG/MAG insuffisant / soufflé par le vent sur chantier.",
+      "Pièces épaisses (> 8 mm) soudées bord à bord sans chanfreinage préalable, empêchant la pénétration à cœur.",
+      "Intensité de soudage trop faible (« collage ») ou trop forte (caniveaux fragilisant le métal de base).",
+      "Absence de nettoyage entre deux passes de soudure (inclusions de laitier)."
+    ],
+    "solution": [
+      "Préparer soigneusement les bords (découpe plasma SAF PRO propre, meulage à blanc, chanfrein en V ou X dès que l’épaisseur dépasse 6 à 8 mm).",
+      "Privilégier la préfabrication en atelier abrité du vent avec postes semi-automatiques MIG/MAG 400A/500A sous gaz pour les assemblages structuraux.",
+      "Assurer un piquage et brossage rigoureux entre chaque passe et respecter la séquence de soudage pour limiter les déformations.",
+      "Réaliser un contrôle visuel systématique (continuité, gorge, absence de caniveau/fissure) complété par un contrôle par ressuage sur les nœuds critiques (passerelles, potences, cuves)."
+    ],
+    "avoid": "Ne jamais meuler à ras une soudure structurale de charpente pour « faire joli » sans l’accord de l’ingénieur calcul : vous réduisez sa section résistante.",
+    "tip": "Nos formations pratiques à Douala enseignent justement ces gestes de contrôle qualité aux jeunes soudeurs industriels."
+  },
+  {
+    "id": "dallage-industriel-fissures-retrait",
+    "category": "genie-civil",
+    "categoryLabel": "Génie Civil & Fondations",
+    "date": "Décembre 2026",
+    "readTime": "4 min",
+    "author": "Pôle Génie Civil CONMIX SARL",
+    "severity": "Infrastructures",
+    "title": "Dallage industriel d’entrepôt qui se fissure : les 5 règles d’or du ferraillage et des joints",
+    "summary": "Un hangar neuf perd beaucoup de valeur si son sol se fissure au bout de 3 mois. Voici comment réussir un dallage béton armé durable pour charges lourdes.",
+    "problem": "Peu après le coulage ou dès les premiers passages de camions et chariots élévateurs, des fissures anarchiques apparaissent au milieu du dallage et les bords s’épaufrent.",
+    "causes": [
+      "Remblai mal compacté sous la dalle (tassements différentiels sur sols argileux ou humides).",
+      "Treillis soudé posé à même le sol sans cales à béton (l’acier ne travaille pas et finit par rouiller).",
+      "Absence de joints de retrait sciés à temps : en séchant sous la chaleur tropicale, le béton se rétracte et casse librement.",
+      "Excès d’eau ajouté dans la bétonnière pour faciliter l’étalement, ce qui chute la résistance mécanique du béton."
+    ],
+    "solution": [
+      "Préparer une couche de forme graveleuse compactée par couches successives, puis poser un film polyane d’étanchéité.",
+      "Positionner le ferraillage / treillis soudé sur des cales normalisées (enrobage contrôlé) avec recouvrements conformes et renforts autour des poteaux.",
+      "Couler un béton dosé à 350 kg/m³ minimum (C25/30), vibré à l’aiguille et taloché soigneusement (hélicoptère pour finition lisse industrielle).",
+      "Scier des joints de retrait en panneaux réguliers (ex. 5 × 5 m) dans les 24 à 48 heures suivant le coulage et protéger la prise par cure humide."
+    ],
+    "avoid": "Ne jamais rajouter d’eau à la main sur le béton frais pour lisser plus vite : cela crée une croûte fragile qui poudroie et s’écaille.",
+    "tip": "En confiant à CONMIX SARL à la fois les massifs/dallages et la charpente métallique, vous évitez tout défaut d’alignement entre tiges d’ancrage béton et platines acier."
+  }
+]

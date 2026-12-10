@@ -2050,17 +2050,101 @@ button {
   fill: currentColor;
 }
 
+/* Homepage Forum Preview Cards */
+.forum-preview-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.forum-preview-card {
+  background: var(--steel-850);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-top: 3px solid var(--copper);
+  border-radius: var(--radius-sm);
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  transition: transform 0.22s var(--ease), border-color 0.22s;
+}
+
+.forum-preview-card:hover {
+  transform: translateY(-4px);
+  border-color: rgba(223, 148, 103, 0.55);
+}
+
+.forum-preview-tag {
+  align-self: flex-start;
+  font-family: var(--font-display);
+  font-size: 0.68rem;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--copper-light);
+  background: rgba(194, 116, 71, 0.16);
+  padding: 4px 10px;
+  border-radius: var(--radius-xs);
+}
+
+.forum-preview-card h3 {
+  font-family: var(--font-display);
+  font-size: 1rem;
+  font-weight: 800;
+  color: var(--white);
+  line-height: 1.34;
+}
+
+.forum-preview-card p {
+  font-size: 0.88rem;
+  color: #cbd5e1;
+  line-height: 1.55;
+  flex: 1;
+}
+
+.forum-preview-link {
+  font-family: var(--font-display);
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--copper-light);
+  padding-top: 12px;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  transition: color 0.2s;
+}
+
+.forum-preview-link:hover {
+  color: var(--white);
+}
+
+.forum-preview-cta {
+  margin-top: 28px;
+  padding: 20px 24px;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: var(--radius-sm);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+  font-size: 0.94rem;
+  color: #dce3ec;
+}
+
 /* ==========================================================================
    RESPONSIVE BREAKPOINTS
    ========================================================================== */
 @media (max-width: 1080px) {
   .nav-desktop {
-    gap: 16px;
+    gap: 14px;
   }
 
   .poles-grid,
   .projects-grid,
-  .catalog-grid {
+  .catalog-grid,
+  .forum-preview-grid {
     grid-template-columns: repeat(2, 1fr);
   }
 
@@ -2147,6 +2231,7 @@ button {
   .poles-grid,
   .projects-grid,
   .catalog-grid,
+  .forum-preview-grid,
   .process-grid,
   .qse-grid,
   .form-grid,
